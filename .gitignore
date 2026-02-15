@@ -1,0 +1,16 @@
+# Basics
+*.exe
+*.o
+*.out
+*.log
+
+# Output directory
+output/
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# IDE specific files
+.vscode/
+.idea/
